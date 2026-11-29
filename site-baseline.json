@@ -1,5 +1,5 @@
 {
-  "sha256": "5ef0e606da9d3bd82e4cd733e992ae06c9953a2d2c6f7293406b807bce2d8f59",
+  "sha256": "b087b0c52e04c2e34df5e4c0840cd2a63c51d8654ff5a691ccec4588c24bfc4c",
   "files": [
     ".nojekyll",
     "assets/diagrams/foundation-architecture.svg",
@@ -15,16 +15,16 @@
     "troubleshooting.html"
   ],
   "digests": {
-    "index.html": "a4c8af2e4d79d600b9fd78e7403c1b1ed7a778b8f8d896ecb15e78846eb2fe71",
-    "quickstart.html": "bef67fd2212daa37695576fb889c784a8d7d25757f604d2745d2c1f6b0d467b0",
-    "capabilities.html": "b616538ad4d75cf4beb9acba7cd5b418efe3148493debe176b4ba449de7f4325",
-    "host-matrix.html": "e046e5c26fcfff02020aef83088c9328a1ce1cb94ec4779107af54ee0f28fb6e",
-    "cli-reference.html": "09642ce6f45078e06cef1913cda398c84fff4337f903018747e53c6d4ff7eb58",
-    "troubleshooting.html": "ccee66a054d88fb0c35cd6b5839d1cb1ff73859bf13a75ac5cfc5fd8d070ea2c",
+    "index.html": "69d0acc10f7f9f626be91d3a74ed0af1510a5644849f6a9eeaab354c86d93df6",
+    "quickstart.html": "2e800774654ea9b3773897943ad45566ba87e106c035de0d5c1bd0feef2b7b4e",
+    "capabilities.html": "12865a97df5b2bd892d7bc8daf85998683b4d3085fe664da331376d7d65876f9",
+    "host-matrix.html": "cddc3c9df0882e549e35f19377fa7b1ecc82f324a43f8f1c07a8b5abc2816039",
+    "cli-reference.html": "e8d36eeb871f71edd44a6f8ce322f241f92af89cb3377b4a01bb1f5a6420986d",
+    "troubleshooting.html": "d91d95bc3fcea1ab07c74178dc63903ca4b68f5d1a7522f15287220bbe40755d",
     "assets/theme.css": "5971a6b2217e373c1c5bbda73e31fe57a55e9c011e434bd9dd364875100e50ac",
     "assets/site.js": "bc31e30cf5b4c7738d4b9d87d587fa17348c7bf3572736a8311fe73586ed6308",
     "assets/mark.svg": "90accb38dbfe1304720da596d25dca43dd7013983eefaebe4b79b19a60c70cd3",
-    "assets/search-index.json": "21b6622ea385fd54ceab62f6f5200847a0af3e999ff67e2ba7be064f5be8f184",
+    "assets/search-index.json": "544f86d4b20be9ba12c96afadbc29089595b14af12fafde962b06d7d60664eaa",
     "assets/diagrams/foundation-architecture.svg": "82d619e4768511acce3baea7b89984b791c6bf1c644468629e125171e14aad6c",
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   }

@@ -19,8 +19,8 @@
 当对应精确版本已在公开仓库发布就绪时，技能族项目可固定安装契约与受收容运行时底座，将工程工具包作为开发期依赖接入，并执行只读帮助命令核对入口：
 
 ```sh
-npm install --save-exact skill-family-contracts@0.39.3 skill-family-harness-node@0.39.3
-npm install --save-dev --save-exact skill-family-engineering-kit@0.39.3
+npm install --save-exact skill-family-contracts@0.39.4 skill-family-harness-node@0.39.4
+npm install --save-dev --save-exact skill-family-engineering-kit@0.39.4
 npx skill-family-kit --help
 ```
 
@@ -40,7 +40,7 @@ python3 -m http.server 8000
 - 若技能族接入或门禁运行过程中遇到路径收容拒绝、受管文件锁漂移、三包依赖分层违规或版本锁步不一致等故障，请参阅排障手册：<https://ifoohoo.github.io/skill-family-foundation-site/troubleshooting.html>；下一步接入步骤可参阅快速上手：<https://ifoohoo.github.io/skill-family-foundation-site/quickstart.html>。
 
 <!-- release-skill:capability:safe-first-command -->
-> **安全起点：** 在已发布精确版本可用后，可使用只读命令 `npm exec --package=skill-family-engineering-kit@0.39.3 -- skill-family-kit --help` 查看工程命令说明，不修改任何本地文件或远端状态。
+> **安全起点：** 在已发布精确版本可用后，可使用只读命令 `npm exec --package=skill-family-engineering-kit@0.39.4 -- skill-family-kit --help` 查看工程命令说明，不修改任何本地文件或远端状态。
 
 <!-- release-skill:capability:external-write-boundary -->
 > **外部写入边界：** 站点 HTML 与 `site-baseline.json` 由源工作区的确定性渲染器统一生成并经泄漏扫描与摘要门禁核验；切勿直接手改生成的静态文件。推送分支、创建标签、发布 GitHub Release 与变更 GitHub Pages 设置均须取得当次任务的明确授权。
